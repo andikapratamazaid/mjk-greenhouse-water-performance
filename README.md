@@ -7,23 +7,13 @@ opportunity, and a measurement system for cost and schedule performance.**
 ![Power BI](https://img.shields.io/badge/Power%20BI-PBIP%20Project-F2C811)
 ![Data](https://img.shields.io/badge/Data-Company%20Profile%202023--Present-11648A)
 ![Palette](https://img.shields.io/badge/Palette-PT%20MJK%20Brand-EB008B)
-![AI](https://img.shields.io/badge/Approach-Data--Driven-00ADEE)
+![Approach](https://img.shields.io/badge/Approach-Data--Driven-00ADEE)
 
 > Since becoming a general EPC contractor in 2023, PT MJK has delivered the same
 > two packages again and again: greenhouses and reinforced-concrete groundwater
 > tanks. This project proves the repetition with company data and builds the system
 > that measures whether each repetition gets faster, cheaper, and cleaner.
 
-## Why this project
-
-- **Company data, data-driven throughout.** All 9 company-profile projects from 2023 to
-  ongoing, transcribed verbatim. No estimated figures anywhere.
-- **Company identity.** Palette sampled from the PT MJK logo: blue `#11648A`,
-  magenta `#EB008B`, sky `#00ADEE`.
-- **Business insight, end to end.** From package mix to standardisation decision
-  to the measurement template that makes performance provable.
-- **Effective and high-quality.** Honest about what the compro proves and what
-  must be measured from project records, with the template ready to fill.
 
 ## Headline insight
 
